@@ -1,0 +1,22 @@
+@media screen and (max-width:992px) {
+    #why {
+        height: 900px;
+        background-image: url(images/88cbebb….jpg);
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        position: relative;
+        z-index: 1;
+    }
+    #why::before {
+        content: " ";
+        background-color: #000E1A;
+        height: 900px;
+        position: absolute;
+        z-index: 2;
+        top: 0px;
+        left: 0px;
+        right: 0px;
+        opacity: 0.8;
+    }
+}
